@@ -70,7 +70,7 @@ fun NightModeButton(height: Dp = 100.dp, isNight: Boolean = false) {
     ) { isNight ->
         when (isNight) {
             true -> nightOffset
-            false -> 0.dp
+            false -> dayOffset
         }
     }
     val backgroundColor by transition.animateColor(
