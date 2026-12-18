@@ -1,3 +1,54 @@
+# NightModeButton
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-1.13.0-4285F4?logo=jetpackcompose&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+A **Compose Multiplatform** recreation of the popular "designer vs. developer" night mode button meme.
+
+Original meme: [Link](https://www.youtube.com/shorts/iod_1QcZNAM)
+
+## Demo
+
+![NightModeButton demo](docs/demo.gif)
+
+## Features
+
+- Sun and moon with shadow effects that give them a three-dimensional look
+- Stars and clouds
+- Clouds converted from an SVG file into Compose code
+- Single shared codebase for all supported platforms
+
+## Supported platforms
+
+| Platform | Status |
+| --- | --- |
+| Android | Tested |
+| Desktop (JVM) | Tested (macOS not tested yet) |
+| Web | Tested |
+| iOS | Not tested yet |
+
+## Tech stack
+
+- Kotlin 2.5
+- Compose Multiplatform 1.13.0
+- Gradle (Kotlin DSL)
+
+## Getting started
+
+### Requirements
+
+- Android Studio or IntelliJ IDEA with the Kotlin Multiplatform plugin
+- A JDK compatible with the project's Gradle setup
+- Xcode (macOS only, required for the iOS target)
+
+### Clone
+
+```bash
+git clone https://github.com/mostafakhoshbakht/NightModeButton.git
+cd NightModeButton
+```
+
 This is a Kotlin Multiplatform project targeting Android, iOS, Web, Desktop (JVM).
 
 * [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
