@@ -8,12 +8,9 @@ A **Compose Multiplatform** recreation of the popular "designer vs. developer" n
 
 ## Credits
 
-This project is an adaptation (a Compose Multiplatform implementation) of the night mode button design by **[CREATOR NAME]**,
-[ORIGINAL TITLE]([LINK TO ORIGINAL MATERIAL]), licensed under
+This project is an adaptation (a Compose Multiplatform implementation) of the night mode button design by **Anthony Souza**,
+TOGGLE BUTTON (LIGHT AND DARK MODE)(https://www.figma.com/community/file/1293910475100399964/toggle-button-light-and-dark-mode), licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-Changes made: the design was re-implemented from scratch in Kotlin and Compose Multiplatform.
-The original creator does not endorse this project.
 
 Original meme: [Link](https://www.youtube.com/shorts/iod_1QcZNAM)
 
