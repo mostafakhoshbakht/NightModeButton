@@ -10,7 +10,7 @@ Original meme: [Link](https://www.youtube.com/shorts/iod_1QcZNAM)
 
 ## Demo
 
-![NightModeButton demo](docs/demo.gif)
+https://github.com/user-attachments/assets/b89738cd-9f0b-4908-bf47-bc0e2e284b55
 
 ## Features
 
